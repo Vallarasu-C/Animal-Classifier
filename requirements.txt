@@ -1,0 +1,11 @@
+# Core
+tensorflow>=2.10
+numpy
+matplotlib
+# Optional (useful in notebooks)
+jupyter
+pillow
+
+
+# For reproducible environments you might add exact versions, e.g.:
+# tensorflow==2.11.0
